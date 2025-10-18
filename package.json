@@ -1,0 +1,15 @@
+{
+  "name": "primetradesapp",
+  "private": true,
+  "version": "0.1.0",
+  "description": "PrimeTradesApp monorepo scaffolding for Deriv trading app and backend.",
+  "license": "MIT",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "lint": "echo \"TODO: configure linter\"",
+    "typecheck": "echo \"TODO: configure typechecker\""
+  }
+}
